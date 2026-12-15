@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- viewport: without this, phones show a zoomed-out desktop page -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pratiksha Bundile | Software Engineer</title>
+  <meta name="description" content="Pratiksha Bundile — Software Engineer in Pune working with Odoo 17, Python, FastAPI, React and Angular.">
+
+  <!-- preconnect: opens the font server connection early = faster fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Runs in <head> BEFORE the page is drawn, so dark mode has no white flash -->
+  <script>
+    var t = localStorage.getItem("pb-theme");
+    if (t === "dark" || (!t && matchMedia("(prefers-color-scheme: dark)").matches)) {
+      document.documentElement.classList.add("dk");
+    }
+  </script>
+</head>
+<body>
+
+  <header>
+    <div class="wrap header-row">
+      <a class="logo" href="index.html">Pratiksha<b>.</b></a>
+      <button class="icon-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      <!-- "active" class is set by hand on each page (no framework to do it) -->
+      <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="experience.html">Experience</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="icon-btn" id="theme-btn" aria-label="Switch dark or light theme">☾</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap home-grid">
+      <div>
+        <span class="hi">Hi, I'm</span>
+        <h1>Pratiksha Shrikrushna Bundile</h1>
+        <p class="title">Software Engineer | Odoo · Python · Full Stack Development</p>
+        <p class="intro">
+          I build ERP modules, backend APIs and full-stack web apps. Right now I'm creating
+          custom Odoo 17 modules and integrations at Trinesis Technologies, and building my own
+          FastAPI + Angular / React projects.
+        </p>
+
+        <div class="cta">
+          <a class="btn btn-fill" href="projects.html">View my work</a>
+          <a class="btn btn-line" href="contact.html">Contact me</a>
+          <!-- download attribute: saves the file instead of opening it -->
+          <a class="btn btn-line" href="resume/Pratiksha_Bundile_Resume.pdf" download>Download resume</a>
+        </div>
+
+        <!-- target="_blank" + rel="noopener": new tab, and the new page can't control this one -->
+        <div class="social">
+          <a href="https://github.com/Pratiksh28" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/pratiksha-bundile-4841612b7/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2ZM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2ZM7.1 20.5H3.5V9h3.6v11.5ZM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0Z"/></svg>
+          </a>
+          <a href="contact.html" aria-label="Email me">
+            <svg viewBox="0 0 24 24"><path d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm10 8.2L3 6.6V18h18V6.6l-9 5.6ZM20.4 6H3.6l8.4 5.2L20.4 6Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="photo-box">
+        <!-- data-photo: custom attribute; script.js swaps in a placeholder if the file is missing -->
+        <img data-photo src="images/profile.jpg" alt="Pratiksha Bundile">
+        <span class="location">📍 Pune, Maharashtra</span>
+      </div>
+    </section>
+
+    <div class="stats">
+      <div><b>7</b><span>Projects</span></div>
+      <div><b>Odoo 17</b><span>Current focus</span></div>
+      <div><b>M.Sc.</b><span>Fergusson College</span></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year"></span> Pratiksha Bundile · Built with HTML, CSS &amp; JavaScript</span>
+      <span class="footer-links">
+        <a href="https://github.com/Pratiksh28" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+        <a href="https://www.linkedin.com/in/pratiksha-bundile-4841612b7/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+      </span>
+    </div>
+  </footer>
+
+  <!-- Loaded at the end of <body>, so the elements it uses already exist -->
+  <script src="js/script.js"></script>
+</body>
+</html>

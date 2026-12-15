@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- viewport: without this, phones show a zoomed-out desktop page -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Pratiksha Bundile</title>
+  <!-- preconnect: opens the font server connection early = faster fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Runs in <head> BEFORE the page is drawn, so dark mode has no white flash -->
+  <script>
+    var t = localStorage.getItem("pb-theme");
+    if (t === "dark" || (!t && matchMedia("(prefers-color-scheme: dark)").matches)) {
+      document.documentElement.classList.add("dk");
+    }
+  </script>
+</head>
+<body>
+
+  <header>
+    <div class="wrap header-row">
+      <a class="logo" href="index.html">Pratiksha<b>.</b></a>
+      <button class="icon-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      <!-- "active" class is set by hand on each page (no framework to do it) -->
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="experience.html">Experience</a>
+        <a href="projects.html" class="active">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="icon-btn" id="theme-btn" aria-label="Switch dark or light theme">☾</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="page-head">
+      <h2>Projects</h2>
+      <p>Things I've built, from ML models to full-stack apps.</p>
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="project">
+        <h3>daily-health <span class="status">Private repo</span></h3>
+        <p>Personalised daily Indian meal plans based on diet type, allergies and health focus, with season-aware suggestions.</p>
+        <div class="tags">
+          <span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">PostgreSQL</span>
+        </div>
+      </article>
+
+      <article class="project">
+        <h3>MessSpot <span class="status">In progress</span></h3>
+        <p>Marketplace connecting diners with local mess owners: map-based discovery, delivery or booked-ahead ordering, owner-managed menus.</p>
+        <div class="tags">
+          <span class="tag">FastAPI</span><span class="tag">Angular</span><span class="tag">PostgreSQL</span><span class="tag">Leaflet</span><span class="tag">JWT</span>
+        </div>
+      </article>
+
+      <article class="project">
+        <h3>Object Detection System</h3>
+        <p>Hybrid YOLOv11 + Mask R-CNN model with test-time augmentation and fusion, improving mAP and F1 on a licence-plate dataset.</p>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">YOLOv11</span><span class="tag">Mask R-CNN</span>
+        </div>
+      </article>
+
+      <article class="project">
+        <h3>Billing Software</h3>
+        <p>Retail POS system with an interactive order-management UI and real-time inventory tracking.</p>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">PyQt5</span><span class="tag">SQLite</span>
+        </div>
+      </article>
+
+      <article class="project">
+        <h3>Cash Balancer APIs <span class="status">Internship</span></h3>
+        <p>Backend APIs for processing bank statement data for CA financial analysis.</p>
+        <div class="tags">
+          <span class="tag">FastAPI</span><span class="tag">Python</span>
+        </div>
+      </article>
+
+      <article class="project">
+        <h3>Employee Management Module</h3>
+        <p>Odoo 17 module with employee stages, auto IDs, security groups, chatter tracking, documents, tags and PDF reports.</p>
+        <div class="tags">
+          <span class="tag">Odoo 17</span><span class="tag">Python</span><span class="tag">XML</span>
+        </div>
+      </article>
+
+      <article class="project">
+        <h3>Portfolio Website</h3>
+        <p>This site: a multi-page website with a dark/light theme and a contact form that emails me.</p>
+        <div class="tags">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">EmailJS</span>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year"></span> Pratiksha Bundile · Built with HTML, CSS &amp; JavaScript</span>
+      <span class="footer-links">
+        <a href="https://github.com/Pratiksh28" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/pratiksha-bundile-4841612b7/" target="_blank" rel="noopener">LinkedIn</a>
+      </span>
+    </div>
+  </footer>
+
+  <!-- Loaded at the end of <body>, so the elements it uses already exist -->
+  <script src="js/script.js"></script>
+</body>
+</html>

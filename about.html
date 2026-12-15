@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- viewport: without this, phones show a zoomed-out desktop page -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Pratiksha Bundile</title>
+  <!-- preconnect: opens the font server connection early = faster fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Runs in <head> BEFORE the page is drawn, so dark mode has no white flash -->
+  <script>
+    var t = localStorage.getItem("pb-theme");
+    if (t === "dark" || (!t && matchMedia("(prefers-color-scheme: dark)").matches)) {
+      document.documentElement.classList.add("dk");
+    }
+  </script>
+</head>
+<body>
+
+  <header>
+    <div class="wrap header-row">
+      <a class="logo" href="index.html">Pratiksha<b>.</b></a>
+      <button class="icon-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      <!-- "active" class is set by hand on each page (no framework to do it) -->
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="experience.html">Experience</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="icon-btn" id="theme-btn" aria-label="Switch dark or light theme">☾</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="page-head">
+      <h2>About me</h2>
+      <p>A little about who I am and what I enjoy building.</p>
+    </div>
+
+    <div class="about-grid">
+      <img data-photo class="about-photo" src="images/office.jpg" alt="Pratiksha at the Trinesis office">
+
+      <div class="about-text">
+        <p>
+          I'm a Software Engineer at <strong>Trinesis Technologies</strong> in Pune, where I build
+          custom Odoo 17 modules and work on ERP integrations.
+        </p>
+        <p>
+          I hold an M.Sc. (Tech.) in Industrial Mathematics with Computer Applications from
+          Fergusson College, so I enjoy problems where logic, data and code meet, from FastAPI
+          backends to object-detection models.
+        </p>
+        <p>
+          I'm curious about how real-world systems work, and I like explaining technical ideas
+          in a clear, simple way.
+        </p>
+
+        <div class="facts">
+          <div><small>Location</small>Pune, Maharashtra</div>
+          <div><small>Current role</small>Software Engineer</div>
+          <div><small>Education</small>M.Sc. (Tech.), 2025</div>
+          <div><small>Open to</small>Full-time roles</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year"></span> Pratiksha Bundile · Built with HTML, CSS &amp; JavaScript</span>
+      <span class="footer-links">
+        <a href="https://github.com/Pratiksh28" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/pratiksha-bundile-4841612b7/" target="_blank" rel="noopener">LinkedIn</a>
+      </span>
+    </div>
+  </footer>
+
+  <!-- Loaded at the end of <body>, so the elements it uses already exist -->
+  <script src="js/script.js"></script>
+</body>
+</html>

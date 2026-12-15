@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- viewport: without this, phones show a zoomed-out desktop page -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills | Pratiksha Bundile</title>
+  <!-- preconnect: opens the font server connection early = faster fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Runs in <head> BEFORE the page is drawn, so dark mode has no white flash -->
+  <script>
+    var t = localStorage.getItem("pb-theme");
+    if (t === "dark" || (!t && matchMedia("(prefers-color-scheme: dark)").matches)) {
+      document.documentElement.classList.add("dk");
+    }
+  </script>
+</head>
+<body>
+
+  <header>
+    <div class="wrap header-row">
+      <a class="logo" href="index.html">Pratiksha<b>.</b></a>
+      <button class="icon-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      <!-- "active" class is set by hand on each page (no framework to do it) -->
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html" class="active">Skills</a>
+        <a href="experience.html">Experience</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="icon-btn" id="theme-btn" aria-label="Switch dark or light theme">☾</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="page-head">
+      <h2>Skills</h2>
+      <p>Tools and technologies I work with.</p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-box">
+        <h3>Languages</h3>
+        <div class="tags">
+          <span class="tag">Core Java</span>
+          <span class="tag">Python</span>
+          <span class="tag">SQL</span>
+          <span class="tag">JavaScript</span>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <h3>Frontend</h3>
+        <div class="tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">Bootstrap</span>
+          <span class="tag">React</span>
+          <span class="tag">Angular</span>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <h3>Backend</h3>
+        <div class="tags">
+          <span class="tag">FastAPI</span>
+          <span class="tag">Spring Boot</span>
+          <span class="tag">SQLAlchemy</span>
+          <span class="tag">REST APIs</span>
+          <span class="tag">JWT auth</span>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <h3>ERP &amp; CRM</h3>
+        <div class="tags">
+          <span class="tag">Odoo 17</span>
+          <span class="tag">Python + XML modules</span>
+          <span class="tag">HubSpot</span>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <h3>Databases</h3>
+        <div class="tags">
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">Oracle</span>
+          <span class="tag">SQLite</span>
+        </div>
+      </div>
+
+      <div class="skill-box">
+        <h3>Tools &amp; ML</h3>
+        <div class="tags">
+          <span class="tag">Git / GitHub</span>
+          <span class="tag">YOLOv11</span>
+          <span class="tag">Mask R-CNN</span>
+          <span class="tag">PyQt5</span>
+          <span class="tag">VB.NET</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year"></span> Pratiksha Bundile · Built with HTML, CSS &amp; JavaScript</span>
+      <span class="footer-links">
+        <a href="https://github.com/Pratiksh28" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/pratiksha-bundile-4841612b7/" target="_blank" rel="noopener">LinkedIn</a>
+      </span>
+    </div>
+  </footer>
+
+  <!-- Loaded at the end of <body>, so the elements it uses already exist -->
+  <script src="js/script.js"></script>
+</body>
+</html>
