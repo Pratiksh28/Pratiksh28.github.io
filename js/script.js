@@ -45,9 +45,9 @@ document.querySelectorAll("img[data-photo]").forEach(function (img) {
 // A static site has no server to send email, so EmailJS does it for us.
 // The public key is meant to be visible: protect it with your domain in
 // EmailJS → Account → Security → Allowed origins.
-const EMAILJS_PUBLIC_KEY = "YOUR_PUBLIC_KEY";
-const EMAILJS_SERVICE_ID = "YOUR_SERVICE_ID";
-const EMAILJS_TEMPLATE_ID = "YOUR_TEMPLATE_ID";
+const EMAILJS_PUBLIC_KEY = "KqXWKRnjzHFkmCH_B";
+const EMAILJS_SERVICE_ID = "service_cz79r3g";
+const EMAILJS_TEMPLATE_ID = "template_zho00ty";
 
 const form = document.getElementById("contact-form"); // null on every page except contact.html
 
@@ -75,8 +75,13 @@ if (form) {
     // emailjs.send returns a Promise: .then = success, .catch = failure, .finally = always
     emailjs
       .send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, {
-        from_name: form.from_name.value, // form.<name> reads an input by its name attribute
+        // form.<name> reads an input by its name attribute.
+        // Both name styles are sent, so {{from_name}} or {{name}} both work in the template.
+        from_name: form.from_name.value,
         from_email: form.from_email.value,
+        name: form.from_name.value,
+        email: form.from_email.value,
+        title: "Portfolio contact form",
         message: form.message.value,
       })
       .then(function () {
