@@ -135,6 +135,13 @@ header {
   color: var(--ink);
   text-decoration: none;
   margin-right: auto; /* in flexbox, auto margin pushes the other items to the far side */
+  display: inline-flex; /* puts the lotus icon and the name side by side */
+  align-items: center;
+  gap: 8px;
+}
+.logo img {
+  width: 32px;
+  height: 32px;
 }
 .logo b {
   color: var(--acc);
