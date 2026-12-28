@@ -187,13 +187,11 @@ header {
 }
 .logo img {
   height: 40px;
-  width: auto; /* keeps the logo's shape (it is wider than tall) */
+  width: auto; /* keeps the logo's shape */
 }
-/* Dark mode: the logo is dark navy, so give it a light badge to stay visible */
+/* Dark mode: the logo is black lines, so invert() turns them white */
 html.dk .logo img {
-  background: #ffffff;
-  border-radius: 6px;
-  padding: 3px 5px;
+  filter: invert(1);
 }
 .logo b {
   color: var(--acc);
