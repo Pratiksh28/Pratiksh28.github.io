@@ -5,7 +5,7 @@ const themeBtn = document.getElementById("theme-btn");
 
 function updateThemeIcon() {
   const isDark = document.documentElement.classList.contains("dk");
-  themeBtn.textContent = isDark ? "☀" : "☾";
+  themeBtn.textContent = isDark ? "Light" : "Dark"; // names the theme you switch TO
 }
 
 themeBtn.addEventListener("click", function () {
@@ -26,6 +26,22 @@ menuBtn.addEventListener("click", function () {
   const isOpen = nav.classList.toggle("show");
   menuBtn.setAttribute("aria-expanded", isOpen); // tells screen readers if the menu is open
 });
+
+/* ---------- Fade-up on scroll ---------- */
+// IntersectionObserver tells us when an element enters the screen (cheaper than a scroll listener)
+const revealItems = document.querySelectorAll(".reveal");
+if ("IntersectionObserver" in window && revealItems.length) {
+  document.documentElement.classList.add("reveal-on"); // only hide items when JS can show them again
+  const observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("in");
+        observer.unobserve(entry.target); // animate once, then stop watching
+      }
+    });
+  }, { threshold: 0.12 });
+  revealItems.forEach(function (el) { observer.observe(el); });
+}
 
 /* ---------- Footer year ---------- */
 document.getElementById("year").textContent = new Date().getFullYear();

@@ -9,7 +9,7 @@
 
   <!-- preconnect: opens the font server connection early = faster fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
 
   <!-- favicon: the small icon in the browser tab -->
   <link rel="icon" type="image/png" href="images/favicon.png">
@@ -38,28 +38,33 @@
         <a href="projects.html">Projects</a>
         <a href="contact.html">Contact</a>
       </nav>
-      <button class="icon-btn" id="theme-btn" aria-label="Switch dark or light theme">☾</button>
+      <button class="icon-btn" id="theme-btn" aria-label="Switch dark or light theme">Dark</button>
     </div>
   </header>
 
   <main>
-    <section class="wrap home-grid">
-      <div>
-        <span class="hi">Hi, I'm</span>
-        <h1>Pratiksha Shrikrushna Bundile</h1>
-        <p class="title">Software Engineer | Odoo · Python · Full Stack Development</p>
-        <p class="intro">
-          I build ERP modules, backend APIs and full-stack web apps. Right now I'm creating
-          custom Odoo 17 modules and integrations at Trinesis Technologies, and building my own
-          FastAPI + Angular / React projects.
-        </p>
+    <!-- Hero: grid-paper background, headline, arch photo -->
+    <section class="hero">
+      <div class="wrap home-grid">
+        <div>
+          <p class="eyebrow"><span class="dot"></span>Open to full-time roles</p>
+          <p class="meta">Pune, India · Software Engineer at Trinesis Technologies</p>
+          <!-- <em> = the italic accent phrase -->
+          <h1>Hi, I'm Pratiksha. I build Odoo modules, backend APIs and <em>full-stack web apps.</em></h1>
+          <p class="intro">
+            I create custom Odoo 17 modules and ERP integrations at Trinesis Technologies, and I build
+            my own projects with FastAPI, Angular and React. I like clean code, clear data and
+            explaining technical ideas simply.
+          </p>
 
-        <div class="cta">
-          <a class="btn btn-fill" href="projects.html">View my work</a>
-          <a class="btn btn-line" href="contact.html">Contact me</a>
-          <!-- download attribute: saves the file instead of opening it -->
-          <a class="btn btn-line" href="resume/Pratiksha_Bundile_Resume.pdf" download>Download resume</a>
-        </div>
+          <div class="cta">
+            <a class="btn btn-fill" href="projects.html">See my work</a>
+            <a class="link" href="contact.html">Contact me</a>
+            <!-- download attribute: saves the file instead of opening it -->
+            <a class="link" href="resume/Pratiksha_Bundile_Resume.pdf" download>Download resume ↓</a>
+          </div>
+
+          <p class="stack">Odoo 17 · Python · FastAPI · Java · Spring Boot · Angular · React · PostgreSQL · Git</p>
 
         <!-- target="_blank" + rel="noopener": new tab, and the new page can't control this one -->
         <div class="social">
@@ -73,20 +78,80 @@
             <svg viewBox="0 0 24 24"><path d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm10 8.2L3 6.6V18h18V6.6l-9 5.6ZM20.4 6H3.6l8.4 5.2L20.4 6Z"/></svg>
           </a>
         </div>
-      </div>
+        </div>
 
-      <div class="photo-box">
-        <!-- data-photo: custom attribute; script.js swaps in a placeholder if the file is missing -->
-        <img data-photo src="images/profile.jpg" alt="Pratiksha Bundile">
-        <span class="location">📍 Pune, Maharashtra</span>
+        <div class="photo-box">
+          <!-- data-photo: custom attribute; script.js swaps in a placeholder if the file is missing -->
+          <img data-photo src="images/profile.jpg" alt="Pratiksha Bundile">
+          <div class="stat-card">
+            <b>7</b>
+            <small>Projects built</small>
+            <small>ML to full stack</small>
+          </div>
+        </div>
       </div>
     </section>
 
-    <div class="stats">
-      <div><b>7</b><span>Projects</span></div>
-      <div><b>Odoo 17</b><span>Current focus</span></div>
-      <div><b>M.Sc.</b><span>Fergusson College</span></div>
-    </div>
+    <!-- Dark band with quick facts -->
+    <section class="band">
+      <div class="wrap facts-band">
+        <div><b>Odoo 17</b><span>Custom modules and ERP integrations</span></div>
+        <div><b>7 projects</b><span>From ML models to full-stack apps</span></div>
+        <div><b>M.Sc. (Tech.)</b><span>Fergusson College, Pune, 2025</span></div>
+        <div><b>Java Full Stack</b><span>Certified, JSpiders Pune</span></div>
+      </div>
+    </section>
+
+    <!-- What I do: numbered cards. "reveal" = fades up on scroll (script.js) -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="label">What I do</p>
+          <h2>Software that keeps <em>business data</em> in order</h2>
+          <p>Four kinds of work I do, at my job and in my own projects.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card reveal">
+            <span class="num">01</span>
+            <h3>Odoo ERP modules</h3>
+            <p>Custom Odoo 17 modules with models, views, security groups, sequences, chatter and PDF reports.</p>
+            <div class="tags"><span class="tag">Odoo 17</span><span class="tag">Python</span><span class="tag">XML</span></div>
+          </article>
+          <article class="card reveal">
+            <span class="num">02</span>
+            <h3>Backend APIs</h3>
+            <p>REST APIs with search, filtering, pagination and JWT auth, built with clean, layered code.</p>
+            <div class="tags"><span class="tag">FastAPI</span><span class="tag">Spring Boot</span><span class="tag">SQLAlchemy</span></div>
+          </article>
+          <article class="card reveal">
+            <span class="num">03</span>
+            <h3>Full-stack web apps</h3>
+            <p>Responsive front ends connected to my own APIs and databases, from idea to working app.</p>
+            <div class="tags"><span class="tag">Angular</span><span class="tag">React</span><span class="tag">PostgreSQL</span></div>
+          </article>
+          <article class="card reveal">
+            <span class="num">04</span>
+            <h3>Machine learning</h3>
+            <p>Object detection with YOLOv11 and Mask R-CNN, using fusion techniques to improve accuracy.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">YOLOv11</span><span class="tag">Mask R-CNN</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing call to action -->
+    <section class="section cta-band">
+      <div class="wrap reveal">
+        <p class="label">Let's talk</p>
+        <h2>Have a role or project <em>in mind?</em></h2>
+        <p>Send me a short message. I usually reply within a day.</p>
+        <div class="cta">
+          <a class="btn btn-fill" href="contact.html">Contact me</a>
+          <a class="link" href="projects.html">See my projects →</a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
