@@ -395,9 +395,17 @@ nav a.active {
     order: -1; /* photo jumps above the text on phones */
     width: min(72%, 300px);
   }
+  /* Smaller stat card on phones, so it doesn't cover the face */
   .stat-card {
-    left: -28px;
-    bottom: 28px;
+    left: -24px;
+    bottom: 14px;
+    padding: 8px 12px 9px;
+  }
+  .stat-card b {
+    font-size: 28px;
+  }
+  .stat-card small {
+    font-size: 9.5px;
   }
 }
 
